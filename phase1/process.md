@@ -1,6 +1,10 @@
+<div dir="rtl" lang="fa">
+
 # فرایند ـ تیم ۱۰ (درمانگاه)
 
 ## ۱. نمودار جریان فرایند
+
+<div dir="ltr">
 
 ```mermaid
 flowchart TD
@@ -25,6 +29,9 @@ flowchart TD
     DEP --> RET["Retrospective و به‌روزرسانی AGENTS.md"]
     RET --> PB
 ```
+
+</div>
+
 
 ## ۲. جدول فعالیت‌ها
 
@@ -65,3 +72,5 @@ flowchart TD
 - [ ] Increment در Sprint Review نمایش داده و با امضای مشتری پذیرفته شده است (G4)
 - [ ] چک‌لیست Deployment و راهنمای کاربر آماده است
 - [ ] Retrospective انجام و فهرست پرسش‌های باز به‌روز شده است
+
+</div>
