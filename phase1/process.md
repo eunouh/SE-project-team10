@@ -22,7 +22,8 @@ flowchart TD
     G2 -->|"تأیید"| BLD["Construction: ایجنت کد و آزمون می‌نویسد"]
     BLD --> G3{"G3: Verification Gate"}
     G3 -->|"رد"| BLD
-    G3 -->|"تأیید"| REV["Sprint Review با مشتری"]
+    G3 -->|"تأیید"| DOC["بازبینی کوتاه پزشک عمومی: سازگاری نوبت و لغو با روال مطب"]
+    DOC --> REV["Sprint Review با مشتری"]
     REV --> G4{"G4: Acceptance Gate"}
     G4 -->|"عدم پذیرش"| PB
     G4 -->|"پذیرش با امضا"| DEP["Deployment به محیط pilot"]
@@ -44,6 +45,7 @@ flowchart TD
 | Privacy impact assessment و Design | ایجنت پیش‌نویس می‌دهد؛ Architect تصمیم می‌گیرد | G2: Architect و در صورت لمس داده پزشکی، مسئول امنیت |
 | Construction (کد و آزمون) | ایجنت | Architect دیف (diff) را بازبینی می‌کند |
 | Verification | QA؛ ایجنت آزمون پیشنهاد می‌دهد | G3: QA کفایت آزمون‌ها و معیارهای پذیرش را تأیید می‌کند |
+| بازبینی روال مطب | پزشک عمومی | پیش از G4: پزشک سازگاری ثبت و لغو نوبت با کار روزانهٔ مطب را تأیید می‌کند |
 | Sprint Review | PM و Analyst با مشتری | G4: امضای پذیرش مشتری |
 | Deployment | PM؛ ایجنت راهنما پیش‌نویس می‌کند | چک‌لیست آمادگی استقرار توسط PM تأیید می‌شود |
 | Retrospective | تیم؛ ایجنت از لاگ‌ها خلاصه می‌سازد | تیم تغییرات فرایند و AGENTS.md را تصویب می‌کند |
@@ -55,7 +57,7 @@ flowchart TD
 | G1: Change Gate | پیش از ورود هر درخواست به Product Backlog | ورود نیازمندی بدون نامه و امضا، که ردگیری‌ناپذیر است و با الزام رسمی سازمان نمی‌خواند |
 | G2: Privacy Gate | پس از Design و پیش از آغاز Construction | طراحی یا ذخیره‌ای که داده‌های پزشکی بیمار را بی‌دلیل نگه می‌دارد یا بدون RBAC در دسترس قرار می‌دهد |
 | G3: Verification Gate | پس از Construction و پیش از Sprint Review | کد ایجنت که آزمون‌های بی‌معنی دارد، معیار پذیرش را نمی‌پوشاند یا رفتار را جعل می‌کند |
-| G4: Acceptance Gate | پایان Sprint Review | تحویل Increment نادرست یا ناخواسته به درمانگاه بدون پذیرش مکتوب |
+| G4: Acceptance Gate | پایان Sprint Review، پس از بازبینی پزشک عمومی | تحویل Increment نادرست یا ناخواسته به درمانگاه بدون پذیرش مکتوب |
 
 ## ۴. Definition of Done
 
